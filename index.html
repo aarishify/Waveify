@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My_Music - Web Player</title>
+    <!-- Google-fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700&display=swap" rel="stylesheet">
+    <!-- Style-Sheet -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Logo -->
+    <link rel="icon" href="pngs/logo.png">
+</head>
+
+<body>
+    <nav>
+        <div class="left-content">
+            <div class="logo-content">
+                <img class="logo" src="pngs/logo.png" alt="">
+                <h1 class="logo-content-text">My_Music</h1>
+            </div>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Services</a></li>
+            </ul>
+        </div>
+        <div class="search-bar">
+            <img src="pngs/search.png" alt="">
+            <input type="text" placeholder="Search" class="search-bar-1">
+        </div>
+    </nav>
+    <section class="hero">
+        <div class="content">
+            <div class="content-1-parent">
+                <div class="content-1">
+                    <div class="functional-logo">
+                        <div class="net"></div>
+                        <div class="functional-logo-1">
+                            <a href="#home">
+                                <img src="pngs/home.png" class="functional-logo-img" alt=""></a>
+                        </div>
+                    </div>
+                    <div class="info">
+                        <img class="info-1" src="pngs/setting.png" alt="">
+                        <img class="info-2" src="pngs/profile.png" alt="">
+                    </div>
+                    <div class="profile none">
+                       <h1 class="plus-2">&#43</h1>
+                        <div class="section-upper ">
+                            <img src="pngs/my.png" class="user-photo" alt="">
+                            <h3>Hi, Aarish</h3>
+                        </div>
+                        <div class="section-botom">
+                            <h3>Account</h3>
+                            <h3>Profile</h3>
+                            <h3>Recents</h3>
+                            <h3>Support</h3>
+                            <h3>Upgrade to Premium</h3>
+                            <h3>Setting</h3>
+                            <h3>Log Out</h3>
+                        </div>
+                    </div>
+                    <div class="setting debaar">
+                        <h1 class="plus-1">&#43</h1>
+                        <div class="option-1">
+                            <img src="pngs/codec.png" class="codec-img" alt="">
+                            <h3>Audio Codec</h3>
+                        </div>
+                        <div class="option-2">
+                            <img src="pngs/hi-res.png" class="hi-res-img" alt="">
+                            <h3>Audio Quality</h3>
+                        </div>
+                        <div class="option-3">
+                            <img src="pngs/equalizer.png" class="equalizer-img" alt="">
+                            <h3>Equalizer</h3>
+                        </div>
+                        <div class="option-4">
+                            <img src="pngs/notification.png" class="notification-img" alt="">
+                            <h3>Notification</h3>
+                        </div>
+                        <div class="option-5">
+                            <img src="pngs/download.jfif" class="language-img" alt="">
+                            <h3>Language</h3>
+                        </div>
+                        <div class="option-6">
+                            <img src="pngs/download-icon.png" class="download-img" alt="">
+                            <h3>Downloads</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="content-2">
+                <div class="sub-content-2">
+                    <div class="links-home">
+                        <div class="links-home-1">
+                            <h3 class="heading-links-home">&#8226 Your Library</h3>
+                            <button class="create-library">
+                                <h3 class="plus">&#43 </h3>
+                                </h4> Create</h4>
+                            </button>
+                        </div>
+                        <div class="create-content remove">
+                            <div class="create-1">
+                                <img src="pngs/create playlist.png" class="create-playlist" alt="">
+                                <div class="text-create">
+                                    <h3>Create Playlist</h3>
+                                    <h4>create your own playlist</h4>
+                                </div>
+                            </div>
+                            <div class="create-2">
+                                <img src="pngs/add mix.png" class="create-playlist" alt="">
+                                <div class="text-create">
+                                    <h3>Create Mix</h3>
+                                    <h4>create your own playlist</h4>
+                                </div>
+                            </div>
+                            <hr class="hr-1">
+                            <div class="create-3">
+                                <img src="pngs/add folder.png" class="create-playlist" alt="">
+                                <div class="text-create">
+                                    <h3>Folder</h3>
+                                    <h4>Organize your songs in folder</h4>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="library">
+                            <div class="library-buttons-bottom">
+                                <button class="playlist-library"></h4> Playlist</h4>
+                                </button>
+                                <button class="artist-library"></h4 class="artist-library-text"> Artist</h4>
+                                </button>
+                            </div>
+                            <div class="content-library">
+                                <div class="library-card-1">
+                                    <img src="pngs/asim azhar.png " class="library-card-1-img" alt="">
+                                    <div class="text-library-card-1">
+                                        <h3>Tarasti Hai Nigahe</h3>
+                                        <div class="bottom-content-text-library-card-1">
+                                            <h4>Playlist</h4>
+                                            <div class="bottom-content-text-library-card-1-1">
+                                                <a href="#">Continue</a>
+                                                <h3>&#9656</h3>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="library-card-1">
+                                    <img src="pngs/rahat fateh ali khan.png " class="library-card-1-img" alt="">
+                                    <div class="text-library-card-1">
+                                        <h3>Afreen Afreen</h3>
+                                        <div class="bottom-content-text-library-card-1">
+                                            <h4>Playlist</h4>
+                                            <div class="bottom-content-text-library-card-1-2">
+                                                <a href="#">Continue</a>
+                                                <h3>&#9656</h3>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="content-library-2 display-none">
+                                <div class="library-card-2">
+                                    <img src="pngs/asim azhar.png " class="library-card-1-img" alt="">
+                                    <div class="text-library-card-1">
+                                        <h3>Asim Azhar</h3>
+                                    </div>
+                                </div>
+                                <div class="library-card-3">
+                                    <img src="pngs/rahat fateh ali khan.png " class="library-card-1-img" alt="">
+                                    <div class="text-library-card-1">
+                                        <h3>Rahat Fateh Ali Khan</h3>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="links-home-2">
+                            <!-- <div class="net"></div> -->
+                            <div class="links-home-2-01">
+                                <div class="function-1">
+                                    <h3>Playlist</h3>
+                                    <h2 class="Arrow">&#9662</h2>
+                                </div>
+                                <div class="function-1">
+                                    <h3>Favourite</h3>
+                                    <h2 class="Arrow">&#9662</h2>
+                                </div>
+                                <div class="function-1">
+                                    <h3>Liked</h3>
+                                    <h2 class="Arrow">&#9662</h2>
+                                </div>
+                                <div class="function-1">
+                                    <h3>Library</h3>
+                                    <h2 class="Arrow">&#9662</h2>
+                                </div>
+                                <div class="function-1">
+                                    <h3>Downloads</h3>
+                                    <h2 class="Arrow">&#9662</h2>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="artists">
+                        <div class="heading-artist">
+                            <h3>&#8226 Your favourite artist</h3>
+                            <button class="edit">
+                                <h4>Edit</h4> &#9662
+                            </button>
+                        </div>
+                        <div class="artist-photos">
+                            <img src="pngs/asim azhar.png" class="asim-azhar" alt="">
+                            <h3>Asim Azhar</h3>
+                            <img src="pngs/atif aslam.png" class="atif-aslam" alt="">
+                            <h3>Atif Aslam</h3>
+                            <img src="pngs/imran khan.png" class="imran-khan" alt="">
+                            <h3>Imran Khan</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="content-3">
+                <div class="search-section display-none">
+                    <div class="song-cards ">
+                        <div class="song-card-1">
+                            <div class="img-search-section">
+                                <img src="pngs/asim azhar song card.png" class="song-card-img-search" alt="">
+                                <img src="pngs/play.png" class="song-card-playbutton-search" id="0" alt="">
+                            </div>
+                            <div class="text-search-song-card">
+                                <h3 class="song-name-search">Galat_Fahmi Asim Azhar</h3>
+                                <h3 class="song-artist-search">Asim Azhar</h3>
+                            </div>
+                        </div>
+                        <div class="song-card-1">
+                            <div class="img-search-section">
+                                <img src="pngs/asim azhar song card.png" class="song-card-img-search" alt="">
+                                <img src="pngs/play.png" class="song-card-playbutton-search" id="1" alt="">
+                            </div>
+                            <div class="text-search-song-card">
+                                <h3 class="song-name-search">Galat_Fahmi Asim Azhar</h3>
+                                <h3 class="song-artist-search">Asim Azhar</h3>
+                            </div>
+                        </div>
+                        <div class="song-card-1">
+                            <div class="img-search-section">
+                                <img src="pngs/asim azhar song card.png" class="song-card-img-search" alt="">
+                                <img src="pngs/play.png" class="song-card-playbutton-search" id="2" alt="">
+                            </div>
+                            <div class="text-search-song-card">
+                                <h3 class="song-name-search">Galat_Fahmi Asim Azhar</h3>
+                                <h3 class="song-artist-search">Asim Azhar</h3>
+                            </div>
+                        </div>
+                        <div class="song-card-1">
+                            <div class="img-search-section">
+                                <img src="pngs/asim azhar song card.png" class="song-card-img-search" alt="">
+                                <img src="pngs/play.png" class="song-card-playbutton-search" id="3" alt="">
+                            </div>
+                            <div class="text-search-song-card">
+                                <h3 class="song-name-search">Galat_Fahmi Asim Azhar</h3>
+                                <h3 class="song-artist-search">Asim Azhar</h3>
+                            </div>
+                        </div>
+                        <div class="song-card-1">
+                            <div class="img-search-section">
+                                <img src="pngs/asim azhar song card.png" class="song-card-img-search" alt="">
+                                <img src="pngs/play.png" class="song-card-playbutton-search" id="4" alt="">
+                            </div>
+                            <div class="text-search-song-card">
+                                <h3 class="song-name-search">Galat_Fahmi Asim Azhar</h3>
+                                <h3 class="song-artist-search">Asim Azhar</h3>
+                            </div>
+                        </div>
+                        <div class="song-card-1">
+                            <div class="img-search-section">
+                                <img src="pngs/asim azhar song card.png" class="song-card-img-search" alt="">
+                                <img src="pngs/play.png" class="song-card-playbutton-search" id="5" alt="">
+                            </div>
+                            <div class="text-search-song-card">
+                                <h3 class="song-name-search">Galat_Fahmi Asim Azhar</h3>
+                                <h3 class="song-artist-search">Asim Azhar</h3>
+                            </div>
+                        </div>
+                        <div class="song-card-1 hide">
+                            <div class="img-search-section">
+                                <img src="pngs/asim azhar song card.png" class="song-card-img-search" alt="">
+                                <img src="pngs/play.png" class="song-card-playbutton-search" id="6" alt="">
+                            </div>
+                            <div class="text-search-song-card">
+                                <h3 class="song-name-search">Galat_Fahmi Asim Azhar</h3>
+                                <h3 class="song-artist-search">Asim Azhar</h3>
+                            </div>
+                        </div>
+                        <div class="song-card-1 hide">
+                            <div class="img-search-section">
+                                <img src="pngs/asim azhar song card.png" class="song-card-img-search" alt="">
+                                <img src="pngs/play.png" class="song-card-playbutton-search" id="7" alt="">
+                            </div>
+                            <div class="text-search-song-card">
+                                <h3 class="song-name-search">Galat_Fahmi Asim Azhar</h3>
+                                <h3 class="song-artist-search">Asim Azhar</h3>
+                            </div>
+                        </div>
+                        <div class="song-card-1 hide">
+                            <div class="img-search-section">
+                                <img src="pngs/asim azhar song card.png" class="song-card-img-search" alt="">
+                                <img src="pngs/play.png" class="song-card-playbutton-search" id="8" alt="">
+                            </div>
+                            <div class="text-search-song-card">
+                                <h3 class="song-name-search">Galat_Fahmi Asim Azhar</h3>
+                                <h3 class="song-artist-search">Asim Azhar</h3>
+                            </div>
+                        </div>
+                        <div class="song-card-1 hide">
+                            <div class="img-search-section">
+                                <img src="pngs/asim azhar song card.png" class="song-card-img-search" alt="">
+                                <img src="pngs/play.png" class="song-card-playbutton-search" id="9" alt="">
+                            </div>
+                            <div class="text-search-song-card">
+                                <h3 class="song-name-search">Galat_Fahmi Asim Azhar</h3>
+                                <h3 class="song-artist-search">Asim Azhar</h3>
+                            </div>
+                        </div>
+                        <div class="song-card-1 hide">
+                            <div class="img-search-section">
+                                <img src="pngs/asim azhar song card.png" class="song-card-img-search" alt="">
+                                <img src="pngs/play.png" class="song-card-playbutton-search" id="10" alt="">
+                            </div>
+                            <div class="text-search-song-card">
+                                <h3 class="song-name-search">Galat_Fahmi Asim Azhar</h3>
+                                <h3 class="song-artist-search">Asim Azhar</h3>
+                            </div>
+                        </div>
+                        <div class="song-card-1 hide">
+                            <div class="img-search-section">
+                                <img src="pngs/asim azhar song card.png" class="song-card-img-search" alt="">
+                                <img src="pngs/play.png" class="song-card-playbutton-search" id="11" alt="">
+                            </div>
+                            <div class="text-search-song-card">
+                                <h3 class="song-name-search">Galat_Fahmi Asim Azhar</h3>
+                                <h3 class="song-artist-search">Asim Azhar</h3>
+                            </div>
+                        </div>
+                        <div class="song-card-1 hide">
+                            <div class="img-search-section">
+                                <img src="pngs/asim azhar song card.png" class="song-card-img-search" alt="">
+                                <img src="pngs/play.png" class="song-card-playbutton-search" id="12" alt="">
+                            </div>
+                            <div class="text-search-song-card">
+                                <h3 class="song-name-search">Galat_Fahmi Asim Azhar</h3>
+                                <h3 class="song-artist-search">Asim Azhar</h3>
+                            </div>
+                        </div>
+                        <div class="song-card-1 hide">
+                            <div class="img-search-section">
+                                <img src="pngs/asim azhar song card.png" class="song-card-img-search" alt="">
+                                <img src="pngs/play.png" class="song-card-playbutton-search" id="13" alt="">
+                            </div>
+                            <div class="text-search-song-card">
+                                <h3 class="song-name-search">Galat_Fahmi Asim Azhar</h3>
+                                <h3 class="song-artist-search">Asim Azhar</h3>
+                            </div>
+                        </div>
+                        <div class="song-card-1 hide">
+                            <div class="img-search-section">
+                                <img src="pngs/asim azhar song card.png" class="song-card-img-search" alt="">
+                                <img src="pngs/play.png" class="song-card-playbutton-search" id="14" alt="">
+                            </div>
+                            <div class="text-search-song-card">
+                                <h3 class="song-name-search">Galat_Fahmi Asim Azhar</h3>
+                                <h3 class="song-artist-search">Asim Azhar</h3>
+                            </div>
+                        </div>
+                        <div class="song-card-1 hide">
+                            <div class="img-search-section">
+                                <img src="pngs/asim azhar song card.png" class="song-card-img-search" alt="">
+                                <img src="pngs/play.png" class="song-card-playbutton-search" id="15" alt="">
+                            </div>
+                            <div class="text-search-song-card">
+                                <h3 class="song-name-search">Galat_Fahmi Asim Azhar</h3>
+                                <h3 class="song-artist-search">Asim Azhar</h3>
+                            </div>
+                        </div>
+                        <div class="song-card-1 hide">
+                            <div class="img-search-section">
+                                <img src="pngs/asim azhar song card.png" class="song-card-img-search" alt="">
+                                <img src="pngs/play.png" class="song-card-playbutton-search" id="16" alt="">
+                            </div>
+                            <div class="text-search-song-card">
+                                <h3 class="song-name-search">Galat_Fahmi Asim Azhar</h3>
+                                <h3 class="song-artist-search">Asim Azhar</h3>
+                            </div>
+                        </div>
+                        <div class="song-card-1 hide">
+                            <div class="img-search-section">
+                                <img src="pngs/asim azhar song card.png" class="song-card-img-search" alt="">
+                                <img src="pngs/play.png" class="song-card-playbutton-search" id="17" alt="">
+                            </div>
+                            <div class="text-search-song-card">
+                                <h3 class="song-name-search">Galat_Fahmi Asim Azhar</h3>
+                                <h3 class="song-artist-search">Asim Azhar</h3>
+                            </div>
+                        </div>
+                        <div class="song-card-1 hide">
+                            <div class="img-search-section">
+                                <img src="pngs/asim azhar song card.png" class="song-card-img-search" alt="">
+                                <img src="pngs/play.png" class="song-card-playbutton-search" id="18" alt="">
+                            </div>
+                            <div class="text-search-song-card">
+                                <h3 class="song-name-search">Galat_Fahmi Asim Azhar</h3>
+                                <h3 class="song-artist-search">Asim Azhar</h3>
+                            </div>
+                        </div>
+                        <div class="song-card-1 hide">
+                            <div class="img-search-section">
+                                <img src="pngs/asim azhar song card.png" class="song-card-img-search" alt="">
+                                <img src="pngs/play.png" class="song-card-playbutton-search" id="19" alt="">
+                            </div>
+                            <div class="text-search-song-card">
+                                <h3 class="song-name-search">Galat_Fahmi Asim Azhar</h3>
+                                <h3 class="song-artist-search">Asim Azhar</h3>
+                            </div>
+                        </div>
+                        <div class="song-card-1 hide">
+                            <div class="img-search-section">
+                                <img src="pngs/asim azhar song card.png" class="song-card-img-search" alt="">
+                                <img src="pngs/play.png" class="song-card-playbutton-search" id="20" alt="">
+                            </div>
+                            <div class="text-search-song-card">
+                                <h3 class="song-name-search">Galat_Fahmi Asim Azhar</h3>
+                                <h3 class="song-artist-search">Asim Azhar</h3>
+                            </div>
+                        </div>
+                        <div class="song-card-1 hide">
+                            <div class="img-search-section">
+                                <img src="pngs/asim azhar song card.png" class="song-card-img-search" alt="">
+                                <img src="pngs/play.png" class="song-card-playbutton-search" id="21" alt="">
+                            </div>
+                            <div class="text-search-song-card">
+                                <h3 class="song-name-search">Galat_Fahmi Asim Azhar</h3>
+                                <h3 class="song-artist-search">Asim Azhar</h3>
+                            </div>
+                        </div>
+                        <div class="song-card-1 hide">
+                            <div class="img-search-section">
+                                <img src="pngs/asim azhar song card.png" class="song-card-img-search" alt="">
+                                <img src="pngs/play.png" class="song-card-playbutton-search" id="22" alt="">
+                            </div>
+                            <div class="text-search-song-card">
+                                <h3 class="song-name-search">Galat_Fahmi Asim Azhar</h3>
+                                <h3 class="song-artist-search">Asim Azhar</h3>
+                            </div>
+                        </div>
+                        <div class="song-card-1 hide">
+                            <div class="img-search-section">
+                                <img src="pngs/asim azhar song card.png" class="song-card-img-search" alt="">
+                                <img src="pngs/play.png" class="song-card-playbutton-search" id="23" alt="">
+                            </div>
+                            <div class="text-search-song-card">
+                                <h3 class="song-name-search">Galat_Fahmi Asim Azhar</h3>
+                                <h3 class="song-artist-search">Asim Azhar</h3>
+                            </div>
+                        </div>
+                        <div class="song-card-1 hide">
+                            <div class="img-search-section">
+                                <img src="pngs/asim azhar song card.png" class="song-card-img-search" alt="">
+                                <img src="pngs/play.png" class="song-card-playbutton-search" id="24" alt="">
+                            </div>
+                            <div class="text-search-song-card">
+                                <h3 class="song-name-search">Galat_Fahmi Asim Azhar</h3>
+                                <h3 class="song-artist-search">Asim Azhar</h3>
+                            </div>
+                        </div>
+                        <div class="song-card-1 hide">
+                            <div class="img-search-section">
+                                <img src="pngs/asim azhar song card.png" class="song-card-img-search" alt="">
+                                <img src="pngs/play.png" class="song-card-playbutton-search" id="25" alt="">
+                            </div>
+                            <div class="text-search-song-card">
+                                <h3 class="song-name-search">Galat_Fahmi Asim Azhar</h3>
+                                <h3 class="song-artist-search">Asim Azhar</h3>
+                            </div>
+                        </div>
+                        <div class="song-card-1 hide">
+                            <div class="img-search-section">
+                                <img src="pngs/asim azhar song card.png" class="song-card-img-search" alt="">
+                                <img src="pngs/play.png" class="song-card-playbutton-search" id="26" alt="">
+                            </div>
+                            <div class="text-search-song-card">
+                                <h3 class="song-name-search">Galat_Fahmi Asim Azhar</h3>
+                                <h3 class="song-artist-search">Asim Azhar</h3>
+                            </div>
+                        </div>
+                        <div class="song-card-1 hide">
+                            <div class="img-search-section">
+                                <img src="pngs/asim azhar song card.png" class="song-card-img-search" alt="">
+                                <img src="pngs/play.png" class="song-card-playbutton-search" id="27" alt="">
+                            </div>
+                            <div class="text-search-song-card">
+                                <h3 class="song-name-search">Galat_Fahmi Asim Azhar</h3>
+                                <h3 class="song-artist-search">Asim Azhar</h3>
+                            </div>
+                        </div>
+                        <div class="song-card-1 hide">
+                            <div class="img-search-section">
+                                <img src="pngs/asim azhar song card.png" class="song-card-img-search" alt="">
+                                <img src="pngs/play.png" class="song-card-playbutton-search" id="28" alt="">
+                            </div>
+                            <div class="text-search-song-card">
+                                <h3 class="song-name-search">Galat_Fahmi Asim Azhar</h3>
+                                <h3 class="song-artist-search">Asim Azhar</h3>
+                            </div>
+                        </div>
+                        <div class="song-card-1 hide">
+                            <div class="img-search-section">
+                                <img src="pngs/asim azhar song card.png" class="song-card-img-search" alt="">
+                                <img src="pngs/play.png" class="song-card-playbutton-search" id="29" alt="">
+                            </div>
+                            <div class="text-search-song-card">
+                                <h3 class="song-name-search">Galat_Fahmi Asim Azhar</h3>
+                                <h3 class="song-artist-search">Asim Azhar</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="content-3-upper" id="home">
+                    <div class="content-3-buttons">
+                        <button class="all-content-3">All</button>
+                        <button class="music-content-3">Music</button>
+                    </div>
+                    <div class="cards">
+                        <div class="row-1">
+                            <div class="card-1">
+                                <img src="pngs/asim azhar song card.png" class="asim-azhar-card-img" alt="">
+                                <div class="text-card-1">
+                                    <h3 class="song-name">Tarasti Hai Nigahe</h3>
+                                </div>
+                                <img src="gif/1.gif" class="music-playing-gif" alt="">
+                                <img src="pngs/play.png" class="play-button-upper" id="0" alt="">
+                            </div>
+                            <div class="card-1">
+                                <img src="pngs/asim azhar song card.png" class="asim-azhar-card-img" alt="">
+                                <div class="text-card-1">
+                                    <h3 class="song-name">Tarasti Hai Nigahe</h3>
+                                </div>
+                                <img src="gif/2.gif" class="music-playing-gif" alt="">
+                                <img src="pngs/play.png" class="play-button-upper" id="1" alt="">
+                            </div>
+                            <div class="card-1">
+                                <img src="pngs/asim azhar song card.png" class="asim-azhar-card-img" alt="">
+                                <div class="text-card-1">
+                                    <h3 class="song-name">Tarasti Hai Nigahe</h3>
+                                </div>
+                                <img src="gif/3.gif" class="music-playing-gif" alt="">
+                                <img src="pngs/play.png" class="play-button-upper" id="2" alt="">
+                            </div>
+                            <div class="card-1">
+                                <img src="pngs/asim azhar song card.png" class="asim-azhar-card-img" alt="">
+                                <div class="text-card-1">
+                                    <h3 class="song-name">Tarasti Hai Nigahe</h3>
+                                </div>
+                                <img src="gif/4.gif" class="music-playing-gif" alt="">
+                                <img src="pngs/play.png" class="play-button-upper" id="3" alt="">
+                            </div>
+                        </div>
+                        <div class="row-2">
+                            <div class="card-1">
+                                <img src="pngs/asim azhar song card.png" class="asim-azhar-card-img" alt="">
+                                <div class="text-card-1">
+                                    <h3 class="song-name">Tarasti Hai Nigahe</h3>
+                                </div>
+                                <img src="gif/5.gif" class="music-playing-gif" alt="">
+                                <img src="pngs/play.png" class="play-button-upper" id="4" alt="">
+                            </div>
+                            <div class="card-1">
+                                <img src="pngs/asim azhar song card.png" class="asim-azhar-card-img" alt="">
+                                <div class="text-card-1">
+                                    <h3 class="song-name">Tarasti Hai Nigahe</h3>
+                                </div>
+                                <img src="gif/6.gif" class="music-playing-gif" alt="">
+                                <img src="pngs/play.png" class="play-button-upper" id="5" alt="">
+                            </div>
+                            <div class="card-1">
+                                <img src="pngs/asim azhar song card.png" class="asim-azhar-card-img" alt="">
+                                <div class="text-card-1">
+                                    <h3 class="song-name">Tarasti Hai Nigahe</h3>
+                                </div>
+                                <img src="gif/7.gif" class="music-playing-gif" alt="">
+                                <img src="pngs/play.png" class="play-button-upper" id="6" alt="">
+                            </div>
+                            <div class="card-1">
+                                <img src="pngs/asim azhar song card.png" class="asim-azhar-card-img" alt="">
+                                <div class="text-card-1">
+                                    <h3 class="song-name">Tarasti Hai Nigahe</h3>
+                                </div>
+                                <img src="gif/8.gif" class="music-playing-gif" alt="">
+                                <img src="pngs/play.png" class="play-button-upper" id="7" alt="">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-playlist">
+                        <div class="content-playlist-1">
+                            <h2 class="heading-playlist">Jump Back In</h2>
+                            <div class="playlist-cards">
+                                <div class="playlist-card-1">
+                                    <img src="pngs/taj-dare-haram.png" class="taj-dare-haram-playlist-card-1" alt="">
+                                    <h3 class="playlist-name">Tajdar-E-Haram </h3>
+                                    <h4 class="playlist-artist-name">Atif Aslam</h4>
+                                    <div class="play-button-playlist"><img src="pngs/play.png"
+                                            class="play-button-playlist-1" id="0" alt="">
+                                        <img src="gif/1.gif" class="gif-playlist" alt="">
+                                    </div>
+                                </div>
+                                <div class="playlist-card-1">
+                                    <img src="pngs/taj-dare-haram.png" class="taj-dare-haram-playlist-card-1" alt="">
+                                    <h3 class="playlist-name">Tajdar-E-Haram </h3>
+                                    <h4 class="playlist-artist-name">Atif Aslam</h4>
+                                    <div class="play-button-playlist"><img src="pngs/play.png"
+                                            class="play-button-playlist-1" id="1" alt="">
+                                        <img src="gif/2.gif" class="gif-playlist" alt="">
+                                    </div>
+                                </div>
+                                <div class="playlist-card-1">
+                                    <img src="pngs/taj-dare-haram.png" class="taj-dare-haram-playlist-card-1" alt="">
+                                    <h3 class="playlist-name">Tajdar-E-Haram </h3>
+                                    <h4 class="playlist-artist-name">Atif Aslam</h4>
+                                    <div class="play-button-playlist"><img src="pngs/play.png"
+                                            class="play-button-playlist-1" id="2" alt="">
+                                        <img src="gif/3.gif" class="gif-playlist" alt="">
+                                    </div>
+                                </div>
+                                <div class="playlist-card-1">
+                                    <img src="pngs/taj-dare-haram.png" class="taj-dare-haram-playlist-card-1" alt="">
+                                    <h3 class="playlist-name">Tajdar-E-Haram </h3>
+                                    <h4 class="playlist-artist-name">Atif Aslam</h4>
+                                    <div class="play-button-playlist"><img src="pngs/play.png"
+                                            class="play-button-playlist-1" id="3" alt="">
+                                        <img src="gif/4.gif" class="gif-playlist" alt="">
+                                    </div>
+                                </div>
+                                <div class="playlist-card-1">
+                                    <img src="pngs/taj-dare-haram.png" class="taj-dare-haram-playlist-card-1" alt="">
+                                    <h3 class="playlist-name">Tajdar-E-Haram </h3>
+                                    <h4 class="playlist-artist-name">Atif Aslam</h4>
+                                    <div class="play-button-playlist"><img src="pngs/play.png"
+                                            class="play-button-playlist-1" id="4" alt="">
+                                        <img src="gif/5.gif" class="gif-playlist" alt="">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="content-playlist-2">
+                            <h2 class="heading-playlist">Recommended for Today</h2>
+                            <div class="playlist-cards">
+                                <div class="playlist-card-2">
+                                    <img src="pngs/taj-dare-haram.png" class="taj-dare-haram-playlist-card-2" alt="">
+                                    <div class="text-playlist-card-2">
+                                        <h3 class="playlist-name-second">Tajdar-E-Haram </h3>
+                                        <h4 class="playlist-artist-name-second">Atif Aslam</h4>
+                                    </div>
+                                    <div class="play-button-playlist-2">
+                                        <img src="gif/1.gif" class="gif-playlist-2" alt="">
+                                        <img src="pngs/play.png" class="play-button-playlist-2-1" id="0" alt="">
+                                    </div>
+                                </div>
+                                <div class="playlist-card-2">
+                                    <img src="pngs/taj-dare-haram.png" class="taj-dare-haram-playlist-card-2" alt="">
+                                    <div class="text-playlist-card-2">
+                                        <h3 class="playlist-name-second">Tajdar-E-Haram </h3>
+                                        <h4 class="playlist-artist-name-second">Atif Aslam</h4>
+                                    </div>
+                                    <div class="play-button-playlist-2">
+                                        <img src="gif/1.gif" class="gif-playlist-2" alt="">
+                                        <img src="pngs/play.png" class="play-button-playlist-2-1" id="1" alt="">
+                                    </div>
+                                </div>
+                                <div class="playlist-card-2">
+                                    <img src="pngs/taj-dare-haram.png" class="taj-dare-haram-playlist-card-2" alt="">
+                                    <div class="text-playlist-card-2">
+                                        <h3 class="playlist-name-second">Tajdar-E-Haram </h3>
+                                        <h4 class="playlist-artist-name-second">Atif Aslam</h4>
+                                    </div>
+                                    <div class="play-button-playlist-2">
+                                        <img src="gif/1.gif" class="gif-playlist-2" alt="">
+                                        <img src="pngs/play.png" class="play-button-playlist-2-1" id="2" alt="">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="recommandation">
+                        <h3 class="heading-recommandation">Songs you might like</h3>
+                        <div class="recommanded-cards">
+                            <div class="recommanded-card-column">
+                                <div class="recommanded-card-row-1">
+                                    <div class="recommanded-card-1">
+                                        <img src="pngs/taj-dare-haram.png" class="recommanded-card-img" alt="">
+
+                                        <div class="text-recommanded-card-1">
+                                            <h5 class="recommanded-song-name-1">Tajdar-E-Haram</h5>
+                                            <h5 class="recommanded-song-name-1-artist-name"> by Atif Aslam</h5>
+                                        </div>
+                                        <div class="play-button-recommanded">
+                                            <img src="gif/1.gif" class="gif-recommanded" alt="">
+                                            <img src="pngs/play.png" class="play-button-recommanded-1" id="0" alt="">
+                                        </div>
+                                    </div>
+                                    <div class="recommanded-card-1">
+                                        <img src="pngs/taj-dare-haram.png" class="recommanded-card-img" alt="">
+                                        <div class="text-recommanded-card-1">
+                                            <h5 class="recommanded-song-name-1">Tajdar-E-Haram</h5>
+                                            <h5 class="recommanded-song-name-1-artist-name"> by Atif Aslam</h5>
+                                        </div>
+                                        <div class="play-button-recommanded">
+                                            <img src="gif/1.gif" class="gif-recommanded" alt="">
+                                            <img src="pngs/play.png" class="play-button-recommanded-1" id="1" alt="">
+                                        </div>
+                                    </div>
+                                    <div class="recommanded-card-1">
+                                        <img src="pngs/taj-dare-haram.png" class="recommanded-card-img" alt="">
+                                        <div class="text-recommanded-card-1">
+                                            <h5 class="recommanded-song-name-1">Tajdar-E-Haram</h5>
+                                            <h5 class="recommanded-song-name-1-artist-name"> by Atif Aslam</h5>
+                                        </div>
+                                        <div class="play-button-recommanded">
+                                            <img src="gif/1.gif" class="gif-recommanded" alt="">
+                                            <img src="pngs/play.png" class="play-button-recommanded-1" id="2" alt="">
+                                        </div>
+                                    </div>
+                                    <div class="recommanded-card-1">
+                                        <img src="pngs/taj-dare-haram.png" class="recommanded-card-img" alt="">
+                                        <div class="text-recommanded-card-1">
+                                            <h5 class="recommanded-song-name-1">Tajdar-E-Haram</h5>
+                                            <h5 class="recommanded-song-name-1-artist-name"> by Atif Aslam</h5>
+                                        </div>
+                                        <div class="play-button-recommanded">
+                                            <img src="gif/1.gif" class="gif-recommanded" alt="">
+                                            <img src="pngs/play.png" class="play-button-recommanded-1" id="3" alt="">
+                                        </div>
+                                    </div>
+                                    <div class="recommanded-card-1">
+                                        <img src="pngs/taj-dare-haram.png" class="recommanded-card-img" alt="">
+                                        <div class="text-recommanded-card-1">
+                                            <h5 class="recommanded-song-name-1">Tajdar-E-Haram</h5>
+                                            <h5 class="recommanded-song-name-1-artist-name"> by Atif Aslam</h5>
+                                        </div>
+                                        <div class="play-button-recommanded">
+                                            <img src="gif/1.gif" class="gif-recommanded" alt="">
+                                            <img src="pngs/play.png" class="play-button-recommanded-1" id="4" alt="">
+                                        </div>
+                                    </div>
+                                    <div class="recommanded-card-1">
+                                        <img src="pngs/taj-dare-haram.png" class="recommanded-card-img" alt="">
+                                        <div class="text-recommanded-card-1">
+                                            <h5 class="recommanded-song-name-1">Tajdar-E-Haram</h5>
+                                            <h5 class="recommanded-song-name-1-artist-name"> by Atif Aslam</h5>
+                                        </div>
+                                        <div class="play-button-recommanded">
+                                            <img src="gif/1.gif" class="gif-recommanded" alt="">
+                                            <img src="pngs/play.png" class="play-button-recommanded-1" id="5" alt="">
+                                        </div>
+                                    </div>
+                                    <div class="recommanded-card-1">
+                                        <img src="pngs/taj-dare-haram.png" class="recommanded-card-img" alt="">
+                                        <div class="text-recommanded-card-1">
+                                            <h5 class="recommanded-song-name-1">Tajdar-E-Haram</h5>
+                                            <h5 class="recommanded-song-name-1-artist-name"> by Atif Aslam</h5>
+                                        </div>
+                                        <div class="play-button-recommanded">
+                                            <img src="gif/1.gif" class="gif-recommanded" alt="">
+                                            <img src="pngs/play.png" class="play-button-recommanded-1" id="6" alt="">
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="recommanded-card-row-2">
+                                    <div class="recommanded-card-1">
+                                        <img src="pngs/taj-dare-haram.png" class="recommanded-card-img" alt="">
+                                        <div class="text-recommanded-card-1">
+                                            <h5 class="recommanded-song-name-1">Tajdar-E-Haram</h5>
+                                            <h5 class="recommanded-song-name-1-artist-name"> by Atif Aslam</h5>
+                                        </div>
+                                        <div class="play-button-recommanded">
+                                            <img src="gif/1.gif" class="gif-recommanded" alt="">
+                                            <img src="pngs/play.png" class="play-button-recommanded-1" id="7" alt="">
+                                        </div>
+                                    </div>
+                                    <div class="recommanded-card-1">
+                                        <img src="pngs/taj-dare-haram.png" class="recommanded-card-img" alt="">
+                                        <div class="text-recommanded-card-1">
+                                            <h5 class="recommanded-song-name-1">Tajdar-E-Haram</h5>
+                                            <h5 class="recommanded-song-name-1-artist-name"> by Atif Aslam</h5>
+                                        </div>
+                                        <div class="play-button-recommanded">
+                                            <img src="gif/1.gif" class="gif-recommanded" alt="">
+                                            <img src="pngs/play.png" class="play-button-recommanded-1" id="8" alt="">
+                                        </div>
+                                    </div>
+                                    <div class="recommanded-card-1">
+                                        <img src="pngs/taj-dare-haram.png" class="recommanded-card-img" alt="">
+                                        <div class="text-recommanded-card-1">
+                                            <h5 class="recommanded-song-name-1">Tajdar-E-Haram</h5>
+                                            <h5 class="recommanded-song-name-1-artist-name"> by Atif Aslam</h5>
+                                        </div>
+                                        <div class="play-button-recommanded">
+                                            <img src="gif/1.gif" class="gif-recommanded" alt="">
+                                            <img src="pngs/play.png" class="play-button-recommanded-1" id="9" alt="">
+                                        </div>
+                                    </div>
+                                    <div class="recommanded-card-1">
+                                        <img src="pngs/taj-dare-haram.png" class="recommanded-card-img" alt="">
+                                        <div class="text-recommanded-card-1">
+                                            <h5 class="recommanded-song-name-1">Tajdar-E-Haram</h5>
+                                            <h5 class="recommanded-song-name-1-artist-name"> by Atif Aslam</h5>
+                                        </div>
+                                        <div class="play-button-recommanded">
+                                            <img src="gif/1.gif" class="gif-recommanded" alt="">
+                                            <img src="pngs/play.png" class="play-button-recommanded-1" id="10" alt="">
+                                        </div>
+                                    </div>
+                                    <div class="recommanded-card-1">
+                                        <img src="pngs/taj-dare-haram.png" class="recommanded-card-img" alt="">
+                                        <div class="text-recommanded-card-1">
+                                            <h5 class="recommanded-song-name-1">Tajdar-E-Haram</h5>
+                                            <h5 class="recommanded-song-name-1-artist-name"> by Atif Aslam</h5>
+                                        </div>
+                                        <div class="play-button-recommanded">
+                                            <img src="gif/1.gif" class="gif-recommanded" alt="">
+                                            <img src="pngs/play.png" class="play-button-recommanded-1" id="11" alt="">
+                                        </div>
+                                    </div>
+                                    <div class="recommanded-card-1">
+                                        <img src="pngs/taj-dare-haram.png" class="recommanded-card-img" alt="">
+                                        <div class="text-recommanded-card-1">
+                                            <h5 class="recommanded-song-name-1">Tajdar-E-Haram</h5>
+                                            <h5 class="recommanded-song-name-1-artist-name"> by Atif Aslam</h5>
+                                        </div>
+                                        <div class="play-button-recommanded">
+                                            <img src="gif/1.gif" class="gif-recommanded" alt="">
+                                            <img src="pngs/play.png" class="play-button-recommanded-1" id="12" alt="">
+                                        </div>
+                                    </div>
+                                    <div class="recommanded-card-1">
+                                        <img src="pngs/taj-dare-haram.png" class="recommanded-card-img" alt="">
+                                        <div class="text-recommanded-card-1">
+                                            <h5 class="recommanded-song-name-1">Tajdar-E-Haram</h5>
+                                            <h5 class="recommanded-song-name-1-artist-name"> by Atif Aslam</h5>
+                                        </div>
+                                        <div class="play-button-recommanded">
+                                            <img src="gif/1.gif" class="gif-recommanded" alt="">
+                                            <img src="pngs/play.png" class="play-button-recommanded-1" id="13" alt="">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="content-3-bottom">
+                    <img src="" class="background-acent" alt="">
+                    <div class="show-song">
+                        <div class="show-song-img">
+                            <img src="" class="show-song-img-1" alt="">
+                        </div>
+                        <div class="show-song-text">
+                            <h3 class="show-song-text-1">Play your favourite song</h3>
+                        </div>
+                    </div>
+                    <div class="content-3-bottom-main">
+                        <input type="range" value="0" min="0" max="100" class="my-progress-bar" id="">
+                        <div class="action-buttons">
+                            <img src="pngs/previous.png" class="previous" alt="">
+                            <img src="pngs/play.png" class="play-pause" alt="">
+                            <img src="pngs/next.png" class="next" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="app.js"></script>
+    <script src="app-2.js"></script>
+</body>
+</html>
